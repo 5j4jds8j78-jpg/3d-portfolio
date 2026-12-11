@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Едуард Цапенко — 3D-візуалізація товарів</title>
+<meta name="description" content="Предметні 3D-рендери в Blender, картки товарів для маркетплейсів, банери. Працюю віддалено.">
+<link rel="preload" href="fonts/Onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="nav__name" href="#top">Едуард Цапенко</a>
+  <nav aria-label="Розділи">
+    <a href="#works">Роботи</a>
+    <a href="#about">Про мене</a>
+    <a href="#contact">Контакт</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero__text">
+      <h1>Рендери товарів у&nbsp;3D</h1>
+      <p class="hero__lead">Фотореалістичні рендери в Blender для магазинів і реклами, картки для Rozetka та Prom, банери. Скло, рідина, тканина, шкіра.</p>
+      <p class="hero__meta">Віддалено · Нідерланди, UTC+1</p>
+      <a class="btn" href="#contact">Обговорити задачу</a>
+    </div>
+    <figure class="hero__media">
+      <video src="img/serum.mp4" poster="img/serum_hero.webp" autoplay muted loop playsinline preload="metadata" aria-label="Анімація сироватки ELIRA: крапля, політ флакона, макро"></video>
+      <figcaption>ELIRA · рендер і ролик 16 с для Reels</figcaption>
+    </figure>
+  </section>
+
+  <section id="works" class="works" aria-label="Роботи">
+
+    <article class="case">
+      <header class="case__head">
+        <h2>ELIRA, сироватка</h2>
+        <p>Концепт для портфоліо: флакон, піпетка й крапля, світло як для зйомки косметики. Кадри з ролика для Reels.</p>
+        <dl class="credits"><div><dt>Що</dt><dd>3D-модель, матеріали скла й рідини, анімація</dd></div><div><dt>Інструменти</dt><dd>Blender, Cycles</dd></div></dl>
+      </header>
+      <div class="row row--3 row--tall">
+        <img src="img/serum_drop.webp" width="900" height="1600" loading="lazy" alt="Крапля сироватки падає з піпетки у флакон ELIRA">
+        <img src="img/serum_float.webp" width="900" height="1600" loading="lazy" alt="Флакон ELIRA в повітрі з краплями на персиковому тлі">
+        <img src="img/serum_macro.webp" width="900" height="1600" loading="lazy" alt="Макро ковпачка піпетки з золотим кільцем">
+      </div>
+    </article>
+
+    <article class="case">
+      <header class="case__head">
+        <h2>Пружина, дивани на замовлення</h2>
+        <p>Рендери для сайту-конфігуратора: 2 моделі, 11 оббивок, 2 варіанти ніжок, усього 44 кадри з однаковим світлом. Плюс розріз, щоб показати пружини й наповнення.</p>
+        <dl class="credits"><div><dt>Що</dt><dd>Моделі, тканини й шкіра, серія рендерів, сайт</dd></div><div><dt>Сайт</dt><dd><a href="https://pruzhyna-dyvany-demo-site.netlify.app" target="_blank" rel="noopener">демо-конфігуратор ↗</a></dd></div></dl>
+      </header>
+      <img class="wide tone" src="img/sofa_koniak.webp" width="1800" height="1200" loading="lazy" alt="Тримісний шкіряний диван кольору коньяк на букових ніжках">
+      <div class="row row--62">
+        <img class="tone" src="img/sofa_cut.webp" width="1800" height="1200" loading="lazy" alt="Диван у розрізі: каркас, пружинний блок, піна">
+        <img src="img/sofa_macro.webp" width="1200" height="800" loading="lazy" alt="Макро шва-кедера на оливковій оббивці">
+      </div>
+    </article>
+
+    <article class="case">
+      <header class="case__head">
+        <h2>ZARIO, павербанк</h2>
+        <p>Картки товару для маркетплейсу: 7 слайдів на 3D-рендерах одного продукту, українською та російською.</p>
+        <dl class="credits"><div><dt>Що</dt><dd>Рендери, макети карток 2000×2000</dd></div><div><dt>Для</dt><dd>Rozetka, Prom</dd></div></dl>
+      </header>
+      <div class="row row--3">
+        <img src="img/zario_main.webp" width="1200" height="1200" loading="lazy" alt="Головна картка: чорний павербанк ZARIO на білому тлі">
+        <img src="img/zario_life.webp" width="1200" height="1200" loading="lazy" alt="Картка з павербанком на дерев'яному столі, що заряджає телефон">
+        <img src="img/zario_details.webp" width="1200" height="1200" loading="lazy" alt="Картка з деталями: індикатор, порти, алюмінієвий корпус">
+      </div>
+    </article>
+
+    <article class="case">
+      <header class="case__head">
+        <h2>Рівень, етапи ремонту</h2>
+        <p>Одна кімната від бетону до готового інтер'єру, для сайту ремонтної бригади. Потягніть повзунок, щоб порівняти.</p>
+        <dl class="credits"><div><dt>Що</dt><dd>Інтер'єр, 4 стадії, сайт із калькулятором</dd></div><div><dt>Інструменти</dt><dd>Blender, Cycles</dd></div></dl>
+      </header>
+      <div class="compare" style="--pos:50%">
+        <img src="img/riven_after.webp" width="1800" height="1200" loading="lazy" alt="Після: вітальня з диваном, кріслом і паркетом">
+        <div class="compare__before"><img src="img/riven_before.webp" width="1800" height="1200" loading="lazy" alt="До: бетонна кімната без оздоблення"></div>
+        <span class="compare__tag compare__tag--l" aria-hidden="true">До</span>
+        <span class="compare__tag compare__tag--r" aria-hidden="true">Після</span>
+        <input type="range" min="0" max="100" value="50" aria-label="Порівняти до і після">
+      </div>
+    </article>
+
+    <article class="case">
+      <header class="case__head">
+        <h2>KAVA LAB, вивіска кав'ярні</h2>
+        <p>Логотип у 3D: світна вивіска на цегляному фасаді вечірньої кав'ярні, з анімацією для соцмереж.</p>
+        <dl class="credits"><div><dt>Що</dt><dd>Сцена, світло, анімація логотипа</dd></div><div><dt>Інструменти</dt><dd>Blender</dd></div></dl>
+      </header>
+      <img class="wide" src="img/kava.webp" width="1600" height="1200" loading="lazy" alt="Вивіска KAVA LAB над вітриною кав'ярні ввечері під дощем">
+    </article>
+
+  </section>
+
+  <section id="about" class="about">
+    <h2>Про мене</h2>
+    <div class="about__body">
+      <p>Роблю предметну 3D-візуалізацію: товар, якого ще немає на фото, або який треба показати в усіх кольорах з однаковим світлом. Працюю в Blender, обробка в Photoshop, логотипи у векторі. Перед повною серією показую тестовий кадр, щоб погодити світло й ракурс.</p>
+      <p class="skills">Blender · Cycles · скло, рідина, тканина, шкіра · серії рендерів · картки для маркетплейсів · банери · анімація логотипа · Photoshop · Illustrator · HTML/CSS</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Є товар, який треба показати?</h2>
+    <p>Напишіть, що за товар і де будуть зображення. Відповім того ж дня.</p>
+    <a class="btn btn--big" href="mailto:sharpyuoshapi@gmail.com?subject=3D-%D0%B2%D1%96%D0%B7%D1%83%D0%B0%D0%BB%D1%96%D0%B7%D0%B0%D1%86%D1%96%D1%8F">sharpyuoshapi@gmail.com</a>
+  </section>
+
+</main>
+
+<footer class="foot">Едуард Цапенко · 3D-візуалізація · 2026</footer>
+
+<script>
+document.querySelectorAll('.compare').forEach(c=>{const r=c.querySelector('input');const u=()=>c.style.setProperty('--pos',r.value+'%');r.addEventListener('input',u);u();});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){document.querySelectorAll('video[autoplay]').forEach(v=>{v.removeAttribute('autoplay');v.pause();v.controls=true;});}
+</script>
+</body>
+</html>
